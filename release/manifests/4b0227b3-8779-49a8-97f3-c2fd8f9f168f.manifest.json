@@ -1,0 +1,26 @@
+{
+  "id": "4b0227b3-8779-49a8-97f3-c2fd8f9f168f",
+  "alias": "LoadFabricCssApplicationCustomizer",
+  "componentType": "Extension",
+  "extensionType": "ApplicationCustomizer",
+  "version": "0.0.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "loaderConfig": {
+    "internalModuleBaseUrls": [
+      "<!-- PATH TO CDN -->"
+    ],
+    "entryModuleId": "load-fabric-css-application-customizer",
+    "scriptResources": {
+      "load-fabric-css-application-customizer": {
+        "type": "path",
+        "path": "load-fabric-css-application-customizer_ab3fadb85292767cfedb.js"
+      },
+      "@microsoft/sp-application-base": {
+        "type": "component",
+        "id": "4df9bb86-ab0a-4aab-ab5f-48bf167048fb",
+        "version": "1.21.1"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "load-fabric-css-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/loadFabricCss/LoadFabricCssApplicationCustomizer.js",
+          "manifest": "./src/extensions/loadFabricCss/LoadFabricCssApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "LoadFabricCssApplicationCustomizerStrings": "lib/extensions/loadFabricCss/loc/{locale}.js"
+  }
+}

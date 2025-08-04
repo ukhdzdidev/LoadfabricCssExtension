@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.18.2",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "fabric-css-extension",
+    "libraryId": "83d539d9-4666-43ec-886c-c1e1089e96f2",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "fabric-css-extension",
+    "solutionShortDescription": "fabric-css-extension description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

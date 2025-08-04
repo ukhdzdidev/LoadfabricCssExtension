@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="LoadFabricCss"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ComponentId="4b0227b3-8779-49a8-97f3-c2fd8f9f168f"
+        Properties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </ClientSideComponentInstance>
+</Elements>
